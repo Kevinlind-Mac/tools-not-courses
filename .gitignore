@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Metro / debug
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# TypeScript
+*.tsbuildinfo
+
+# local env — keep tracked examples
+.env
+.env.*
+!.env.example
+
+# native signing
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# generated native projects
+ios/
+android/
+
+# OS
+.DS_Store
