@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "SkinScan",
+    "slug": "skinscan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.skinscan.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FBF7F4",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.skinscan.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "SkinScan uses the camera to photograph product ingredient labels.",
+          "photosPermission": "SkinScan lets you choose a photo of an ingredient label from your library."
+        }
+      ]
+    ],
+    "scheme": "skinscan",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
